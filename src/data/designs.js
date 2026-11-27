@@ -1,5 +1,7 @@
-// Curated Realistic Gypsum Ceiling & Wall Panel Designs — Avazan Group (افازان م.م.ح)
-// 100% Genuine completed project photographs and technical drywall execution specifications
+
+const ASSET = `${import.meta.env.BASE_URL}images/`;
+
+// Curated Gypsum Ceiling & Wall Panel Designs — Avazan Group
 
 export const DESIGN_CATEGORIES = [
   {
@@ -60,14 +62,13 @@ export const DESIGN_CATEGORIES = [
 ];
 
 export const GYPSUM_DESIGNS = [
-  // 1. Concentric Multi-Tier Cove Ceiling (Flagship Masterpiece)
   {
     id: "des-multi-01",
     name: "Concentric Multi-Tier Cove Ceiling",
     nameAr: "سقف صالة متدرج بإضاءة مخفية",
     category: "Multi-Tier & Tray Ceilings",
     categoryId: "multi-tier",
-    image: "/images/hero-ceiling.jpg", // Signature client photo!
+    image: `${ASSET}hero-ceiling.jpg`,
     description: "Flagship multi-layered geometric stepped ceiling. Multiple nested rectangular gypsum tiers floating beneath one another, each fitted with concealed warm cove troughs casting an unbroken ambient glow across the ceiling plane.",
     layers: "Triple Cascading Layers (200mm Total Drop)",
     boardType: "12.5mm Saint-Gobain Gyproc / Knauf Certified Boards",
@@ -78,15 +79,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Reinforced structural slab bracket for heavy center chandelier",
     isFeatured: true
   },
-
-  // 2. Perimeter Floating Drop with Hidden Light
   {
     id: "des-cove-01",
     name: "Perimeter Floating Drop with Hidden Light",
     nameAr: "سقف ساقط بإضاءة مخفية",
     category: "Concealed Cove Ceilings",
     categoryId: "cove-lighting",
-    image: "/images/portfolio/ceiling-01.jpg",
+    image: `${ASSET}portfolio/ceiling-01.jpg`,
     description: "Crisp perimeter border with a recessed cove channel projecting unbroken warm indirect light. Preserves full slab height in the room center for maximum headroom while neatly routing AC pipes.",
     layers: "Perimeter Step (125mm Drop)",
     boardType: "12.5mm Knauf Standard Plasterboard with Mitered Corners",
@@ -97,15 +96,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Center slab clearance for standard ceiling fans",
     isFeatured: true
   },
-
-  // 3. Suspended Rectangular Living Room Tray
   {
     id: "des-tray-01",
     name: "Suspended Rectangular Living Room Tray",
     nameAr: "سقف صالة مستطيل بإنارة مخفية",
     category: "Multi-Tier & Tray Ceilings",
     categoryId: "multi-tier",
-    image: "/images/portfolio/ceiling-03.jpg",
+    image: `${ASSET}portfolio/ceiling-03.jpg`,
     description: "Clean rectangular false ceiling with recessed inner cove and flush-mounted warm spotlights. Perfectly frames living room seating arrangements and large window sightlines.",
     layers: "Double Tier Rectangular Tray (120mm Drop)",
     boardType: "12.5mm Saint-Gobain Gyproc Plasterboard",
@@ -116,15 +113,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Reinforced twin anchor points for lighting fixtures",
     isFeatured: true
   },
-
-  // 4. Floating Central Island Ceiling
   {
     id: "des-cove-02",
     name: "Floating Central Island Ceiling",
     nameAr: "سقف معلق بجزيرة مضيئة",
     category: "Concealed Cove Ceilings",
     categoryId: "cove-lighting",
-    image: "/images/portfolio/ceiling-06.jpg",
+    image: `${ASSET}portfolio/ceiling-06.jpg`,
     description: "Central suspended gypsum raft with 360-degree perimeter halo cove lighting and four corner downlights, creating a luxurious floating effect without direct diode glare.",
     layers: "Suspended Center Raft (130mm Drop)",
     boardType: "12.5mm High-Density Gypsum Board",
@@ -135,15 +130,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Multi-point suspension grid anchored directly to RCC slab",
     isFeatured: false
   },
-
-  // 5. Stepped Architectural Cove Trough
   {
     id: "des-cove-03",
     name: "Stepped Architectural Cove Trough",
     nameAr: "تفاصيل مسار الإضاءة المخفية",
     category: "Concealed Cove Ceilings",
     categoryId: "cove-lighting",
-    image: "/images/portfolio/decor-03.jpg",
+    image: `${ASSET}portfolio/decor-03.jpg`,
     description: "Specialized cove trough with a 75mm upstand lip that completely conceals LED strips while bouncing smooth indirect illumination across the ceiling.",
     layers: "Architectural Cove Profile (110mm Drop)",
     boardType: "12.5mm Moisture-Resistant Gypsum Board",
@@ -154,15 +147,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Rigid perimeter framing",
     isFeatured: false
   },
-
-  // 6. Minimalist Single Plane Flush Ceiling
   {
     id: "des-single-01",
     name: "Minimalist Single Plane Flush Ceiling",
     nameAr: "سقف ناعم مستوي مع سبوت لايت",
     category: "Single Layer Ceilings",
     categoryId: "single-layer",
-    image: "/images/portfolio/ceiling-05.jpg",
+    image: `${ASSET}portfolio/ceiling-05.jpg`,
     description: "Monolithic smooth false ceiling with flush-mounted micro spotlights and shadow reveal edges. Engineered for standard ceiling heights to route electrical cables and AC lines neatly.",
     layers: "Single Plane (85mm Drop)",
     boardType: "12.5mm Saint-Gobain Gyproc Regular Plasterboard",
@@ -173,15 +164,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Reinforced fan clamp hook tested up to 25 kg",
     isFeatured: false
   },
-
-  // 7. Classical Wall Mouldings & Arched Niches
   {
     id: "des-decor-01",
     name: "Classical Wall Mouldings & Arched Niches",
     nameAr: "براويز جبس جدارية وأقواس",
     category: "Gypsum Decor & POP",
     categoryId: "gypsum-decor",
-    image: "/images/portfolio/decor-01.jpg",
+    image: `${ASSET}portfolio/decor-01.jpg`,
     description: "Artisan gypsum wall picture frames (براويز جبس), classical perimeter cornices, and recessed arched display niches designed to add refined architectural character.",
     layers: "Applied Gypsum Wall Mouldings & Cornices",
     boardType: "High-Purity Cast Gypsum (>95% Purity)",
@@ -192,15 +181,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Wall mounted decorative detailing",
     isFeatured: true
   },
-
-  // 8. Handcrafted POP Rosette & Classic Ceiling Medallion
   {
     id: "des-decor-02",
     name: "Handcrafted POP Rosette & Cornice Medallion",
     nameAr: "روزيت وقبة جبسية كلاسيكية",
     category: "Gypsum Decor & POP",
     categoryId: "gypsum-decor",
-    image: "/images/portfolio/decor-02.jpg",
+    image: `${ASSET}portfolio/decor-02.jpg`,
     description: "Plaster of Paris central medallion hand-cast and finished with botanical relief details, engineered to anchor heavy crystal chandeliers safely.",
     layers: "Hand-Molded POP Centerpiece & Crown Moulding",
     boardType: "Pure Grade Gypsum Plaster of Paris Casting",
@@ -211,15 +198,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Heavy chandelier structural anchor point",
     isFeatured: false
   },
-
-  // 9. Architectural Fluted Gypsum Wall Panel
   {
     id: "des-panel-01",
     name: "Architectural Fluted Gypsum Wall Panel",
     nameAr: "ألواح جدران مضلعة مع إضاءة",
     category: "Wall Panels & Partitions",
     categoryId: "partitions",
-    image: "/images/portfolio/panels-02.jpg",
+    image: `${ASSET}portfolio/panels-02.jpg`,
     description: "3D fluted plasterboard wall installation featuring concealed vertical LED accent lighting and shelving integration for modern TV feature walls.",
     layers: "Fluted 3D Gypsum Cladding",
     boardType: "12.5mm Impact-Resistant Gypsum Boards",
@@ -230,15 +215,13 @@ export const GYPSUM_DESIGNS = [
     loadBearing: "Reinforced internal timber framing for TV mount",
     isFeatured: true
   },
-
-  // 10. Acoustic Drywall Partition with TV Cavity
   {
     id: "des-panel-02",
     name: "Acoustic Drywall Partition with TV Cavity",
     nameAr: "قواطع جبس بورد عازلة للصوت",
     category: "Wall Panels & Partitions",
     categoryId: "partitions",
-    image: "/images/portfolio/panels-01.jpg",
+    image: `${ASSET}portfolio/panels-01.jpg`,
     description: "High-acoustic double-layer drywall partition on 70mm GI steel studs with 50mm rockwool insulation (52 dB sound attenuation) for complete residential and office privacy.",
     layers: "Double Layer Gypsum (Each Side) + Acoustic Infill",
     boardType: "12.5mm Saint-Gobain SoundShield Gyproc",

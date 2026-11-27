@@ -1,5 +1,7 @@
-// Completed Gypsum Board Projects — Avazan Group (Eastern Province, Saudi Arabia)
-// Genuine completed project photographs and technical drywall execution specifications
+
+const ASSET = `${import.meta.env.BASE_URL}images/`;
+
+// Completed Gypsum Board Projects — Avazan Group
 
 export const COMPLETED_PROJECTS = [
   {
@@ -10,7 +12,7 @@ export const COMPLETED_PROJECTS = [
     area: "650 sq.ft Majlis & Living Salon",
     duration: "5 Working Days",
     completionYear: "2024",
-    image: "/images/hero-ceiling.jpg",
+    image: `${ASSET}hero-ceiling.jpg`,
     summary: "Complete transformation of a bare concrete slab into a majestic triple-tier nested rectangular gypsum false ceiling with 3000K warm concealed cove lighting (إضاءة مخفية) and perimeter recessed spotlights.",
     scopeOfWork: [
       "Precision laser leveling and GI perimeter channel anchoring to RCC slab",
@@ -20,8 +22,8 @@ export const COMPLETED_PROJECTS = [
     ],
     materials: "Saint-Gobain Gyproc / Knauf 12.5mm boards, 0.50mm BMT GI steel framing, anti-crack jointing compound",
     hasBeforeAfter: true,
-    beforeImage: "/images/portfolio/ceiling-09.jpg", // Pre-finish installation stage
-    afterImage: "/images/hero-ceiling.jpg" // Finished masterpiece with warm cove lighting
+    beforeImage: `${ASSET}portfolio/ceiling-09.jpg`,
+    afterImage: `${ASSET}hero-ceiling.jpg`
   },
   {
     id: "proj-02",
@@ -31,7 +33,7 @@ export const COMPLETED_PROJECTS = [
     area: "420 sq.ft Master Bedroom & Dressing Room",
     duration: "4 Working Days",
     completionYear: "2024",
-    image: "/images/portfolio/ceiling-01.jpg",
+    image: `${ASSET}portfolio/ceiling-01.jpg`,
     summary: "Suspended perimeter false ceiling with concealed pelmet for motorized drapery and indirect 3000K perimeter cove lighting (إضاءة مخفية) providing zero-glare relaxation illumination.",
     scopeOfWork: [
       "Perimeter drop with 150mm curtain pelmet pocket",
@@ -41,8 +43,8 @@ export const COMPLETED_PROJECTS = [
     ],
     materials: "12.5mm Moisture Resistant Gypsum Boards, Knauf GI heavy-duty framing",
     hasBeforeAfter: true,
-    beforeImage: "/images/portfolio/ceiling-07.jpg",
-    afterImage: "/images/portfolio/ceiling-01.jpg"
+    beforeImage: `${ASSET}portfolio/ceiling-07.jpg`,
+    afterImage: `${ASSET}portfolio/ceiling-01.jpg`
   },
   {
     id: "proj-03",
@@ -52,7 +54,7 @@ export const COMPLETED_PROJECTS = [
     area: "1,150 sq.ft Commercial Floor Division",
     duration: "7 Working Days",
     completionYear: "2024",
-    image: "/images/portfolio/panels-01.jpg",
+    image: `${ASSET}portfolio/panels-01.jpg`,
     summary: "High-acoustic drywall gypsum partitions creating executive suites and meeting rooms with 52 dB sound attenuation and fire resistance.",
     scopeOfWork: [
       "Double layer 12.5mm SoundShield gypsum boards on both sides",
@@ -71,7 +73,7 @@ export const COMPLETED_PROJECTS = [
     area: "540 sq.ft Formal Dining Hall",
     duration: "6 Working Days",
     completionYear: "2024",
-    image: "/images/portfolio/decor-03.jpg",
+    image: `${ASSET}portfolio/decor-03.jpg`,
     summary: "Architectural gypsum decorative moulding and cornice work with integrated cove illumination and hand-cast ceiling medallions.",
     scopeOfWork: [
       "Classical gypsum wall mouldings and ceiling cornices",
