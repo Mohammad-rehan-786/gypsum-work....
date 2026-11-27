@@ -1,0 +1,341 @@
+/* ==========================================================================
+   AVORA GROUP — ARCHITECTURAL DESIGN SYSTEM (AVAZAN GROUP STYLE)
+   Deep Navy (#0E2A4A), Warm Gypsum (#F4F6F8), Hidden Cove Glow (#F2CF8A), Coral (#E8664A)
+   ========================================================================== */
+
+:root {
+  /* Avazan-Inspired Architectural Palette */
+  --navy: #0E2A4A;                /* Signature Deep Architectural Navy */
+  --navy-deep: #081B30;           /* Darker Midnight Navy */
+  --navy-light: #173E69;          /* Medium Architectural Navy */
+  --navy-card: #143356;           /* Navy Card Fill */
+  
+  --bg-primary: #FFFFFF;          /* Pure White */
+  --bg-secondary: #F4F6F8;        /* Clean Gypsum Off-White */
+  --bg-card: #FFFFFF;             /* Crisp Card */
+  --bg-dark: #0E2A4A;             /* Dark Sections */
+  
+  /* Typography Colors */
+  --ink: #16222F;                 /* Deep Charcoal Navy Text */
+  --text-main: #16222F;           /* Main Heading / Body */
+  --text-secondary: #556275;      /* Editorial Muted Slate */
+  --text-muted: #7E8B9E;          /* Light Muted */
+  --text-inverse: #FFFFFF;        /* Pure White on Dark */
+  --text-inverse-muted: #CDD7E3;  /* Subdued Light Text */
+
+  /* Hidden Cove Lighting Glow Accents */
+  --glow: #F2CF8A;                /* Warm 3000K Cove Lighting Amber Glow */
+  --glow-shadow: 0 0 16px 3px rgba(242, 207, 138, 0.65);
+  --gold-primary: #C5A880;        /* Refined Champagne Gold */
+  --gold-hover: #A67D4B;          /* Deeper Bronze Gold */
+  --gold-light: #FBF6EE;          /* Pale Tint */
+  --gold-border: rgba(197, 168, 128, 0.4);
+  --gold-gradient: linear-gradient(135deg, #F2CF8A 0%, #D4AF37 50%, #B89047 100%);
+
+  /* Coral & Direct CTAs */
+  --coral: #E8664A;               /* Avazan Coral Accent */
+  --coral-dark: #B8412A;
+  --whatsapp-green: #25D366;
+  --whatsapp-dark: #1EBE5D;
+
+  /* UI Borders & Lines */
+  --line: #E1E6ED;
+  --border-light: #E1E6ED;
+  --border-subtle: rgba(14, 42, 74, 0.08);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 2px 8px rgba(14, 42, 74, 0.05);
+  --shadow-md: 0 6px 20px rgba(14, 42, 74, 0.08);
+  --shadow-lg: 0 16px 36px rgba(14, 42, 74, 0.12);
+  --shadow-glow: 0 0 20px rgba(242, 207, 138, 0.45);
+
+  /* Fonts */
+  --font-heading: 'Fraunces', 'Cinzel', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & Transitions */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --transition-fast: 0.18s ease;
+  --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--glow);
+  color: var(--navy);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--navy);
+  letter-spacing: -0.015em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Container */
+.container {
+  width: min(1180px, 100% - 36px);
+  margin-inline: auto;
+}
+
+.section {
+  padding-top: 54px;
+  padding-bottom: 54px;
+  position: relative;
+}
+
+.section-bg-secondary {
+  background-color: var(--bg-secondary);
+}
+
+.section-bg-white {
+  background-color: #FFFFFF;
+}
+
+.section-bg-dark {
+  background-color: var(--navy);
+  color: var(--text-inverse);
+}
+
+.section-bg-dark h1,
+.section-bg-dark h2,
+.section-bg-dark h3,
+.section-bg-dark h4 {
+  color: #FFFFFF;
+}
+
+.section-bg-dark p {
+  color: var(--text-inverse-muted);
+}
+
+/* Section Header */
+.section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 30px auto;
+}
+
+.section-header.left-aligned {
+  text-align: left;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--navy);
+  margin-bottom: 8px;
+  background: rgba(14, 42, 74, 0.07);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+.section-bg-dark .section-kicker {
+  background: rgba(242, 207, 138, 0.15);
+  color: var(--glow);
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+
+/* Avazan Signature Glow Bar */
+.glow-bar,
+.gold-divider {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin: 12px auto 16px auto;
+  background: var(--glow);
+  box-shadow: var(--glow-shadow);
+  border-radius: 2px;
+}
+
+.gold-divider.left-aligned {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.section-desc {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 11px 22px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  outline: none;
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: var(--navy-light);
+  transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+  background: var(--whatsapp-green);
+  color: #FFFFFF;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover {
+  background: var(--whatsapp-dark);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #FFFFFF;
+  color: var(--navy);
+  border: 1.5px solid var(--line);
+}
+
+.btn-secondary:hover {
+  border-color: var(--navy);
+  transform: translateY(-2px);
+}
+
+.btn-line-white {
+  background: transparent;
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-line-white:hover {
+  background: #FFFFFF;
+  color: var(--navy);
+}
+
+.btn-sm {
+  padding: 7px 15px;
+  font-size: 0.8rem;
+}
+
+.btn-lg {
+  padding: 13px 26px;
+  font-size: 0.96rem;
+}
+
+/* Sticky Contact Bar (Avazan Signature Feature) */
+.sticky-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--line);
+  padding: 10px 16px;
+  gap: 10px;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.sticky-bar .btn {
+  flex: 1;
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  font-size: 0.86rem;
+}
+
+/* Modals */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 42, 74, 0.82);
+  backdrop-filter: blur(6px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .sticky-bar {
+    display: flex;
+  }
+  body {
+    padding-bottom: 60px; /* Space for sticky bar */
+  }
+}
